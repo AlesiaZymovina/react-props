@@ -1,9 +1,8 @@
 import Card from '../Card/Card';
-import './CardList.css';
 
 function CardList({ cards }) {
   return (
-    <div className="card-list">
+    <div className="flex flex-wrap justify-center">
       {cards.map(card => (
         <Card
           key={card.id}

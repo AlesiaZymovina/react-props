@@ -1,5 +1,4 @@
 import CardList from './components/CardList/CardList';
-import './App.css';
 
 function App() {
   const cardsData = [
@@ -19,17 +18,19 @@ function App() {
       id: 3,
       title: "Вагар",
       description: "Стародавній дракон",
-      image: "https://preview.redd.it/does-anyone-else-not-really-like-vhagars-saggy-neck-v0-jcjetxmepdwa1.jpg?width=640&crop=smart&auto=webp&s=f11686e604f3bd0ae071599fd518464620e4ab0b"
+      image: "https://i.redd.it/oo90j5dbsxya1.jpg"
     }
   ];
 
   return (
-    <div>
-      <h1 style={{ textAlign: 'center', color: 'darkred' }}>
+    <div className="min-h-screen bg-gray-900">
+      
+      <h1 className="text-center text-red-500 text-3xl font-bold py-6">
         Дім Таргарієнів
       </h1>
 
       <CardList cards={cardsData} />
+
     </div>
   );
 }
